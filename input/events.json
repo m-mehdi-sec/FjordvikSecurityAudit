@@ -1,0 +1,14 @@
+{
+    "events": [
+        {"hostname":"srv-ad-01","result":"failed","user":"admin","timestamp":"2026-12-08T08:00:00Z"},
+        {"hostname":"srv-ad-01","result":"failed","user":"admin","timestamp":"2026-12-08T08:01:00Z"},
+        {"hostname":"srv-ad-01","result":"failed","user":"admin","timestamp":"2026-12-08T08:02:00Z"},
+        {"hostname":"srv-web-01","result":"successful","user":"anna","timestamp":"2026-12-08T08:03:00Z"},
+        {"hostname":"srv-db-01","result":"failed","user":"service","timestamp":"2026-12-08T08:04:00Z"},
+        {"hostname":"srv-db-01","result":"failed","user":"service","timestamp":"2026-12-08T08:05:00Z"},
+        {"hostname":"srv-app-01","result":"failed","user":"bob","timestamp":"2026-12-08T08:06:00Z"},
+        {"hostname":"srv-ghost-01","result":"failed","user":"admin","timestamp":"2026-12-08T08:07:00Z"},
+        {"hostname":"srv-file-01","result":"successful","user":"clara","timestamp":"2026-12-08T08:08:00Z"},
+        {"hostname":"srv-backup-01","result":"successful","user":"backup","timestamp":"2026-12-08T08:09:00Z"}
+    ]
+}

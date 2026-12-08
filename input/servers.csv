@@ -1,0 +1,7 @@
+hostname,os,criticality,patch_age_days,endpoint_protection
+srv-ad-01,Windows,high,45,true
+srv-web-01,Linux,high,12,true
+srv-db-01,Linux,high,65,false
+srv-file-01,Windows,medium,80,true
+srv-app-01,Linux,medium,20,false
+srv-backup-01,Windows,high,8,true

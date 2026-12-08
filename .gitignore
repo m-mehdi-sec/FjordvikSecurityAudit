@@ -1,0 +1,7 @@
+# Generated findings reports and execution logs
+/output/*/findings.csv
+/output/*/execution.log
+
+# Temporary report files
+*.tmp
+*.tmp.*
